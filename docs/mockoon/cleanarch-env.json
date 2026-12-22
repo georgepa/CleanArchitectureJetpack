@@ -1,0 +1,99 @@
+{
+  "uuid": "46c745c5-1cb7-46e6-8675-7412bd29b810",
+  "lastMigration": 33,
+  "name": "CleanArchitectureJetpack",
+  "endpointPrefix": "",
+  "latency": 0,
+  "port": 3004,
+  "hostname": "",
+  "folders": [],
+  "routes": [
+    {
+      "uuid": "07894074-060b-4309-b9ee-198c6b4e7386",
+      "type": "http",
+      "documentation": "",
+      "method": "get",
+      "endpoint": "api/users",
+      "responses": [
+        {
+          "uuid": "e0aedcfe-c2c5-48bf-b884-be301fe6755f",
+          "body": "[\n  {\n    \"id\": 1,\n    \"first_name\": \"Maria\",\n    \"last_name\": \"Papadopoulou\",\n    \"email\": \"maria.p@example.com\",\n    \"avatar_url\": \"https://i.pravatar.cc/150?img=1\",\n    \"job_title\": \"Android Developer\",\n    \"is_active\": true\n  },\n  {\n    \"id\": 2,\n    \"first_name\": \"Nikos\",\n    \"last_name\": \"Georgiou\",\n    \"email\": \"nikos.g@example.com\",\n    \"avatar_url\": \"https://i.pravatar.cc/150?img=3\",\n    \"job_title\": \"Backend Engineer\",\n    \"is_active\": true\n  },\n  {\n    \"id\": 3,\n    \"first_name\": \"Eleni\",\n    \"last_name\": \"Konstantinou\",\n    \"email\": \"eleni.k@example.com\",\n    \"avatar_url\": \"https://i.pravatar.cc/150?img=5\",\n    \"job_title\": \"Product Designer\",\n    \"is_active\": false\n  },\n  {\n    \"id\": 4,\n    \"first_name\": \"Dimitris\",\n    \"last_name\": \"Alexiou\",\n    \"email\": \"dimitris.a@example.com\",\n    \"avatar_url\": \"https://i.pravatar.cc/150?img=8\",\n    \"job_title\": \"QA Engineer\",\n    \"is_active\": true\n  },\n  {\n    \"id\": 5,\n    \"first_name\": \"Sofia\",\n    \"last_name\": \"Nikolaou\",\n    \"email\": \"sofia.n@example.com\",\n    \"avatar_url\": \"https://i.pravatar.cc/150?img=9\",\n    \"job_title\": \"iOS Developer\",\n    \"is_active\": true\n  }\n]\n",
+          "latency": 0,
+          "statusCode": 200,
+          "label": "",
+          "headers": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "bodyType": "INLINE",
+          "filePath": "",
+          "databucketID": "",
+          "sendFileAsBody": false,
+          "rules": [],
+          "rulesOperator": "OR",
+          "disableTemplating": false,
+          "fallbackTo404": false,
+          "default": true,
+          "crudKey": "id",
+          "callbacks": []
+        }
+      ],
+      "responseMode": null,
+      "streamingMode": null,
+      "streamingInterval": 0
+    }
+  ],
+  "rootChildren": [
+    {
+      "type": "route",
+      "uuid": "07894074-060b-4309-b9ee-198c6b4e7386"
+    }
+  ],
+  "proxyMode": false,
+  "proxyHost": "",
+  "proxyRemovePrefix": false,
+  "tlsOptions": {
+    "enabled": false,
+    "type": "CERT",
+    "pfxPath": "",
+    "certPath": "",
+    "keyPath": "",
+    "caPath": "",
+    "passphrase": ""
+  },
+  "cors": true,
+  "headers": [
+    {
+      "key": "Content-Type",
+      "value": "application/json"
+    },
+    {
+      "key": "Access-Control-Allow-Origin",
+      "value": "*"
+    },
+    {
+      "key": "Access-Control-Allow-Methods",
+      "value": "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS"
+    },
+    {
+      "key": "Access-Control-Allow-Headers",
+      "value": "Content-Type, Origin, Accept, Authorization, Content-Length, X-Requested-With"
+    }
+  ],
+  "proxyReqHeaders": [
+    {
+      "key": "",
+      "value": ""
+    }
+  ],
+  "proxyResHeaders": [
+    {
+      "key": "",
+      "value": ""
+    }
+  ],
+  "data": [],
+  "callbacks": []
+}
