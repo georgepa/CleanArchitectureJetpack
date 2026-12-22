@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "first_name": "Maria",
+    "last_name": "Papadopoulou",
+    "email": "maria.p@example.com",
+    "avatar_url": "https://i.pravatar.cc/150?img=1",
+    "job_title": "Android Developer",
+    "is_active": true
+  },
+  {
+    "id": 2,
+    "first_name": "Nikos",
+    "last_name": "Georgiou",
+    "email": "nikos.g@example.com",
+    "avatar_url": "https://i.pravatar.cc/150?img=3",
+    "job_title": "Backend Engineer",
+    "is_active": true
+  },
+  {
+    "id": 3,
+    "first_name": "Eleni",
+    "last_name": "Konstantinou",
+    "email": "eleni.k@example.com",
+    "avatar_url": "https://i.pravatar.cc/150?img=5",
+    "job_title": "Product Designer",
+    "is_active": false
+  },
+  {
+    "id": 4,
+    "first_name": "Dimitris",
+    "last_name": "Alexiou",
+    "email": "dimitris.a@example.com",
+    "avatar_url": "https://i.pravatar.cc/150?img=8",
+    "job_title": "QA Engineer",
+    "is_active": true
+  },
+  {
+    "id": 5,
+    "first_name": "Sofia",
+    "last_name": "Nikolaou",
+    "email": "sofia.n@example.com",
+    "avatar_url": "https://i.pravatar.cc/150?img=9",
+    "job_title": "iOS Developer",
+    "is_active": true
+  }
+]
