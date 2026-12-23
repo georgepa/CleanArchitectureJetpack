@@ -8,9 +8,9 @@ and its own git commit.
 | 0 | Project setup + git + docs | Repo, docs structure | ✅ |
 | 1 | [Networking setup + Mockoon](steps/01-setup.md) | Version catalog, Retrofit, kotlinx.serialization, cleartext config, Mockoon | ✅ |
 | 2 | [Domain layer: Users](steps/02-domain.md) | Models, repository interface, use case, dependency inversion | ✅ |
-| 3 | Data layer: Users | DTO, ApiService, mapper, repository implementation, `Result` | ⬜ |
-| 4 | Manual dependency injection | AppContainer, Application class, ViewModel factory | ⬜ |
-| 5 | ViewModel + UiState | StateFlow vs LiveData, sealed UiState, viewModelScope, UDF | ⬜ |
+| 3 | [Data layer: Users](steps/03-data.md) | DTO, ApiService, mapper, repository implementation, `Result` | ✅ (follow-ups open) |
+| 4 | [Manual dependency injection](steps/04-manual-di.md) | AppContainer, Application class, first real call from the app | ⬜ |
+| 5 | ViewModel + UiState | ViewModel factory, StateFlow vs LiveData, sealed UiState, viewModelScope, UDF | ⬜ |
 | 6 | First Compose screen: Users list | Composables, Modifier, LazyColumn, state hoisting, Preview | ⬜ |
 | 7 | Loading / error / retry | Rendering by state, events up / state down | ⬜ |
 | 8 | Detail screen + Navigation Compose | Type-safe routes, arguments, back stack | ⬜ |

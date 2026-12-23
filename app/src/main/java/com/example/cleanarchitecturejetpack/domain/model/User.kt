@@ -5,8 +5,8 @@ data class User(
     val firstName: String,
     val lastName: String,
     val email: String,
-    val avatarUrl: String,
-    val jobTitle: String,
+    val avatarUrl: String?,
+    val jobTitle: String?,
     val isActive: Boolean
 )
 {
