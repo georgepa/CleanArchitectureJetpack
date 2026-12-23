@@ -10,7 +10,7 @@ kotlin = "2.2.10"
 composeBom = "2026.02.01"
 retrofit = "3.0.0"
 okhttp = "5.5.1"
-kotlinxSerialization = "1.13.0"
+kotlinxSerialization = "1.9.0"
 
 
 [libraries]

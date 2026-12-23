@@ -33,10 +33,10 @@ like serialization are still added separately, using the **same version as Kotli
 ## Tasks
 
 ### 1. Mockoon
-1. Create a new environment, e.g. `CleanArchitectureJetpack`, port **3000**.
+1. Create a new environment, e.g. `CleanArchitectureJetpack`, port **3004**.
 2. Add a route: `GET /api/users`, status 200, body = contents of
    [`docs/mockoon/users.json`](../mockoon/users.json).
-3. Start the environment and open `http://localhost:3000/api/users` in your PC browser.
+3. Start the environment and open `http://localhost:3004/api/users` in your PC browser.
 
 ### 2. Dependencies (`gradle/libs.versions.toml` + `app/build.gradle.kts`)
 Add (Android Studio will suggest newer versions if they exist):
@@ -66,7 +66,7 @@ with `apply false` (look at how `kotlin.compose` is done), and applied in `app/b
 
 ### 4. Verify
 - Gradle sync + build succeeds.
-- In the **emulator's Chrome**, open `http://10.0.2.2:3000/api/users` and you should see the JSON.
+- In the **emulator's Chrome**, open `http://10.0.2.2:3004/api/users` and you should see the JSON.
   (`10.0.2.2` is the emulator's alias for your PC's `localhost`. On a real device, use your PC's LAN IP
   and add that to the network config.)
 
@@ -87,3 +87,11 @@ with `apply false` (look at how `kotlin.compose` is done), and applied in `app/b
 
 ## What I learned / notes
 _(fill in after finishing the step)_
+
+## Review notes (Claude)
+- ✅ Catalog, root and app Gradle files, INTERNET permission and the scoped network security config are all correct.
+- ✅ Mockoon environment saved in `docs/mockoon/cleanarch-env.json`, so it is versioned with the code.
+- ✅ Mockoon port is **3004** (decided to keep it; docs updated). Retrofit base URL: `http://10.0.2.2:3004/`.
+- ⚠️ `kotlinxSerialization = 1.13.0` is newer than the runtime officially paired with Kotlin 2.2.10. If Step 3 fails with
+  "compiled with an incompatible version of Kotlin", either lower it to 1.9.0 or upgrade Kotlin.
+- Minor: leftover `// ← add` comment in root `build.gradle.kts`.

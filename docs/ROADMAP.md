@@ -6,8 +6,8 @@ and its own git commit.
 | # | Step | Main concepts | Status |
 |---|------|---------------|--------|
 | 0 | Project setup + git + docs | Repo, docs structure | ✅ |
-| 1 | [Networking setup + Mockoon](steps/01-setup.md) | Version catalog, Retrofit, kotlinx.serialization, cleartext config, Mockoon | ⬜ |
-| 2 | Domain layer: Users | Models, repository interface, use case, dependency inversion | ⬜ |
+| 1 | [Networking setup + Mockoon](steps/01-setup.md) | Version catalog, Retrofit, kotlinx.serialization, cleartext config, Mockoon | ✅ |
+| 2 | [Domain layer: Users](steps/02-domain.md) | Models, repository interface, use case, dependency inversion | ✅ |
 | 3 | Data layer: Users | DTO, ApiService, mapper, repository implementation, `Result` | ⬜ |
 | 4 | Manual dependency injection | AppContainer, Application class, ViewModel factory | ⬜ |
 | 5 | ViewModel + UiState | StateFlow vs LiveData, sealed UiState, viewModelScope, UDF | ⬜ |

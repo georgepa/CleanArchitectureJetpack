@@ -49,4 +49,4 @@ Dependency rule: `presentation → domain ← data`. Domain depends on nothing.
 
 - AGP 9.x (Kotlin built in, no `kotlin-android` plugin), Kotlin 2.2, Compose BOM, Material3.
 - Version catalog: `gradle/libs.versions.toml`.
-- Emulator reaches Mockoon on the host via `http://10.0.2.2:3000/`.
+- Emulator reaches Mockoon on the host via `http://10.0.2.2:3004/` (Mockoon environment port is **3004**; Retrofit base URL must match).
