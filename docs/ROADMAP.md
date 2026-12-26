@@ -10,7 +10,7 @@ and its own git commit.
 | 2 | [Domain layer: Users](steps/02-domain.md) | Models, repository interface, use case, dependency inversion | ✅ |
 | 3 | [Data layer: Users](steps/03-data.md) | DTO, ApiService, mapper, repository implementation, `Result` | ✅ (follow-ups open) |
 | 4 | [Dependency injection with Hilt](steps/04-hilt-di.md) | @HiltAndroidApp, modules (@Provides, @Binds), @Inject, first real call from the app | ✅ |
-| 5 | ViewModel + UiState | @HiltViewModel, StateFlow vs LiveData, sealed UiState, viewModelScope, UDF | ⬜ |
+| 5 | [ViewModel + UiState](steps/05-viewmodel-uistate.md) | @HiltViewModel, StateFlow vs LiveData, sealed UiState, viewModelScope, UDF | ⬜ |
 | 6 | First Compose screen: Users list | Composables, Modifier, LazyColumn, state hoisting, Preview | ⬜ |
 | 7 | Loading / error / retry | Rendering by state, events up / state down | ⬜ |
 | 8 | Detail screen + Navigation Compose | Type-safe routes, arguments, back stack | ⬜ |
