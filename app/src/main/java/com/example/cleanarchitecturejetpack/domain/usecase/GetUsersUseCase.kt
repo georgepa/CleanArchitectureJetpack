@@ -2,8 +2,9 @@ package com.example.cleanarchitecturejetpack.domain.usecase
 
 import com.example.cleanarchitecturejetpack.domain.model.User
 import com.example.cleanarchitecturejetpack.domain.repository.UserRepository
+import javax.inject.Inject
 
-class GetUsersUseCase(
+class GetUsersUseCase @Inject constructor(
     private val repository: UserRepository
 ) {
 

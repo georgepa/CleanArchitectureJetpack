@@ -40,7 +40,7 @@ com.example.cleanarchitecturejetpack
 ├── data/          remote (Retrofit ApiService, DTOs), mapper, repository implementations
 ├── domain/        model, repository interfaces, use cases  (pure Kotlin, no Android imports)
 ├── presentation/  feature packages: ViewModel, UiState, Screen composables
-└── di/            dependency wiring (manual first, Hilt later)
+└── di/            Hilt modules (NetworkModule, RepositoryModule)
 ```
 
 Dependency rule: `presentation → domain ← data`. Domain depends on nothing.

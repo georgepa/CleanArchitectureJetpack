@@ -4,9 +4,10 @@ import com.example.cleanarchitecturejetpack.data.mapper.toDomain
 import com.example.cleanarchitecturejetpack.data.remote.UserApiService
 import com.example.cleanarchitecturejetpack.domain.model.User
 import com.example.cleanarchitecturejetpack.domain.repository.UserRepository
+import javax.inject.Inject
 import kotlin.coroutines.cancellation.CancellationException
 
-class UserRepositoryImpl(
+class UserRepositoryImpl @Inject constructor(
     private val api: UserApiService
 ) : UserRepository {
 

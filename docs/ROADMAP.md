@@ -9,14 +9,14 @@ and its own git commit.
 | 1 | [Networking setup + Mockoon](steps/01-setup.md) | Version catalog, Retrofit, kotlinx.serialization, cleartext config, Mockoon | ✅ |
 | 2 | [Domain layer: Users](steps/02-domain.md) | Models, repository interface, use case, dependency inversion | ✅ |
 | 3 | [Data layer: Users](steps/03-data.md) | DTO, ApiService, mapper, repository implementation, `Result` | ✅ (follow-ups open) |
-| 4 | [Manual dependency injection](steps/04-manual-di.md) | AppContainer, Application class, first real call from the app | ⬜ |
-| 5 | ViewModel + UiState | ViewModel factory, StateFlow vs LiveData, sealed UiState, viewModelScope, UDF | ⬜ |
+| 4 | [Dependency injection with Hilt](steps/04-hilt-di.md) | @HiltAndroidApp, modules (@Provides, @Binds), @Inject, first real call from the app | ✅ |
+| 5 | ViewModel + UiState | @HiltViewModel, StateFlow vs LiveData, sealed UiState, viewModelScope, UDF | ⬜ |
 | 6 | First Compose screen: Users list | Composables, Modifier, LazyColumn, state hoisting, Preview | ⬜ |
 | 7 | Loading / error / retry | Rendering by state, events up / state down | ⬜ |
 | 8 | Detail screen + Navigation Compose | Type-safe routes, arguments, back stack | ⬜ |
 | 9 | Search & user input | TextField, remember, debounce with Flow operators | ⬜ |
 | 10 | Create item (POST) + forms | Form state, validation, one-off events | ⬜ |
-| 11 | Hilt | Replacing manual DI, @HiltViewModel | ⬜ |
+| 11 | ~~Hilt~~ | Merged into Step 4 | ➖ |
 | 12 | Room cache (offline-first) | Single source of truth, Flow from DB | ⬜ |
 | 13 | Testing | Fake repositories, ViewModel tests, Compose UI tests | ⬜ |
 | 14 | Multi-module | `:domain`, `:data`, `:app`, enforced dependency rule | ⬜ |
