@@ -19,6 +19,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.lifecycleScope
 import com.example.cleanarchitecturejetpack.domain.usecase.GetUsersUseCase
+import com.example.cleanarchitecturejetpack.presentation.users.UsersRoute
 import com.example.cleanarchitecturejetpack.presentation.users.UsersViewModel
 import com.example.cleanarchitecturejetpack.ui.theme.CleanArchitectureJetpackTheme
 import dagger.hilt.android.AndroidEntryPoint
@@ -29,7 +30,6 @@ import javax.inject.Inject
 @AndroidEntryPoint
 class MainActivity : ComponentActivity() {
 
-    private val viewModel: UsersViewModel by viewModels()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -39,31 +39,10 @@ class MainActivity : ComponentActivity() {
 
                 Scaffold(modifier = Modifier.fillMaxSize()) {
                     innerPadding ->
-                    val state by viewModel.uiState.collectAsStateWithLifecycle()
-                    Text(
-                        text = state.toString(),
-                        modifier = Modifier.padding(innerPadding)
-                    )
+                    UsersRoute(modifier = Modifier.padding((innerPadding)))
                 }
-
             }
         }
 
-    }
-}
-
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
-
-@Preview(showBackground = true)
-@Composable
-fun GreetingPreview() {
-    CleanArchitectureJetpackTheme {
-        Greeting("Android")
     }
 }

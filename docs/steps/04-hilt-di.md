@@ -87,7 +87,7 @@ Use `javax.inject.*` consistently. Autocomplete also offers `jakarta.inject.*`; 
   the AVD from Device Manager.
 
 ### Open follow-ups
-- [ ] `RepositoryModule`: `jakarta.inject.Singleton` → `javax.inject.Singleton` (consistency).
+- [x] `RepositoryModule`: `jakarta.inject.Singleton` → `javax.inject.Singleton` (consistency).
 - [ ] `.gitignore`: add `.kotlin/`, `/.idea/androidTestResultsUserPreferences.xml`, `/.idea/deploymentTargetSelector.xml`.
 - [ ] Optional: `private const val BASE_URL` instead of the inline URL; remove `// ← add` comment in root Gradle file.
 - [ ] Step 3 follow-ups still open (see `03-data.md`).

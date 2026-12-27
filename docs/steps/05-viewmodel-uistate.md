@@ -140,3 +140,20 @@ The sealed interface above, with three states.
 
 ## What I learned / notes
 _(fill in after finishing the step)_
+
+## Review notes (Claude)
+- ✅ `UsersUiState`: sealed interface, `data object Loading`, `data class Success/Error`.
+- ✅ `UsersViewModel`: `@HiltViewModel`, private `MutableStateFlow` + public `asStateFlow()`, `loadUsers()` sets Loading,
+  launches in `viewModelScope`, and uses `Result.fold` to produce exactly one new state.
+- ✅ `MainActivity` only gets the ViewModel (`by viewModels()`) and renders state with `collectAsStateWithLifecycle()`.
+
+### Pitfalls hit in this step
+- **Autocomplete imported `android.os.Message`** for `Error(val message: Message)` → "Argument type mismatch:
+  actual type is 'String', but 'Message' was expected". Always check what an auto-import brought in.
+- **Forgot `: ViewModel()`** → "Unresolved reference … receiver type mismatch: val ViewModel.viewModelScope".
+  `viewModelScope` is an extension property that only exists on `ViewModel` subclasses.
+- **`by` + `collectAsStateWithLifecycle()`** needs `import androidx.compose.runtime.getValue`.
+
+### Open follow-ups
+- [x] Delete `Greeting` / `GreetingPreview` in `MainActivity` (done in Step 6; unused imports still open there).
+- [ ] `.gitignore`: `.kotlin/`, `/.idea/androidTestResultsUserPreferences.xml`, `/.idea/deploymentTargetSelector.xml`.
